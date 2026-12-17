@@ -1,22 +1,28 @@
 # README HELP
 
+> A fun, example-driven guide to writing great GitHub READMEs: every Markdown trick is shown side by side as **Code** and **Preview**.
+
+[![Last commit](https://img.shields.io/github/last-commit/VivicatcHub/readme_help)](https://github.com/VivicatcHub/readme_help/commits/main)
+[![Contributing](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
+
 ## Table of Contents
 
-- [Basics](#Basics)
-  - [The Basics](#The-Basics-of-a-README)
-  - [The Structure](#The-Structure-of-a-README)
-  - [Features](#Features)
-    - [Checkboxes](#Checkboxes)
-    - [Text Effects](#Text-Effects)
+- [Basics](#basics)
+  - [The Basics](#the-basics-of-a-readme)
+  - [The Structure](#the-structure-of-a-readme)
+  - [Features](#features)
+    - [Checkboxes](#checkboxes)
+    - [Text Effects](#text-effects)
     - [Collapsible Block](#collapsible-block)
     - [Special Github Symbols](#special-github-symbols)
     - [Images](#images)
-  - [Keep in Mind](#Things-to-keep-in-Mind)
-- [Cool Features](#Cool-Features)
-  - [Typing SVG](#Typing-SVG)
-  - [Emojis](#Emojis)
-  - [Readme Stats](#Readme-Stats)
-  - [Easy Icons](#Easy-Icons)
+  - [Keep in Mind](#things-to-keep-in-mind)
+- [Cool Features](#cool-features)
+  - [Typing SVG](#typing-svg)
+  - [Emojis](#emojis)
+  - [Readme Stats](#readme-stats)
+  - [Easy Icons](#easy-icons)
+- [Contributors](#contributors)
 
 ## Basics
 
@@ -155,7 +161,7 @@ Bonus tip: Markdown links are your friends! Replace spaces with `-` in headings 
 ```md
 ## Table of Contents
 
-- [The Structure](#the-structure-of-a-readmemd)
+- [The Structure](#the-structure-of-a-readme)
 - [Installation](#installation)
 - [Usage](#usage)
 ```
@@ -172,7 +178,7 @@ Bonus tip: Markdown links are your friends! Replace spaces with `-` in headings 
 
 ## Table of Contents
 
-- [The Structure](#the-structure-of-a-readmemd)
+- [The Structure](#the-structure-of-a-readme)
 - [Installation](#installation)
 - [Usage](#usage)
 </td>
@@ -236,6 +242,8 @@ I am:
 
 Markdown makes it ridiculously easy to spice up your text. Here’s a quick rundown of some effects you can use to grab attention or add style:
 
+<!-- prettier-ignore-start -->
+
 <div align="center">
 <table border="1">
 <tr>
@@ -247,7 +255,7 @@ Markdown makes it ridiculously easy to spice up your text. Here’s a quick rund
 <td align="left">
 
 ```md
-_italic_
+*italic*
 
 _italic_
 
@@ -278,7 +286,7 @@ H<sub>2</sub>
 <tr>
 <td align="left">
 
-_italic_
+*italic*
 
 _italic_
 
@@ -302,6 +310,8 @@ H<sub>2</sub>
 </tr>
 </table>
 </div>
+
+<!-- prettier-ignore-end -->
 
 #### Collapsible Block
 
@@ -369,11 +379,17 @@ Here’s how to do it:
 > [!NOTE]\
 > This is a Note
 
-> [!WARNING]\
-> This is a Warning
+> [!TIP]\
+> This is a Tip
 
 > [!IMPORTANT]\
 > This is important
+
+> [!WARNING]\
+> This is a Warning
+
+> [!CAUTION]\
+> This is a Caution
 ```
 
 </td>
@@ -389,11 +405,17 @@ Here’s how to do it:
 > [!NOTE]\
 > This is a Note
 
-> [!WARNING]\
-> This is a Warning
+> [!TIP]\
+> This is a Tip
 
 > [!IMPORTANT]\
 > This is important
+
+> [!WARNING]\
+> This is a Warning
+
+> [!CAUTION]\
+> This is a Caution
 
 </td>
 </tr>
@@ -407,6 +429,9 @@ Use these symbols to keep your README both informative and visually organized. P
 Want to spice up your README with some eye candy? Images are the way to go! You can add regular images or make them clickable to direct readers somewhere cool—like your project’s repo or your "Buy Me a Coffee" page. ☕
 
 Here’s the how-to:
+
+> [!NOTE]
+> In the **Code** blocks below, long URLs are split over several lines so they fit on screen. When you copy them, put each URL back on a single line, without spaces, or the image won't load.
 
 <div align="center">
 <table border="1">
@@ -425,7 +450,7 @@ Here’s the how-to:
 <!-- Clickable image -->
 
 [![Link](https://www.buymeacoffee.com/assets/img/
-custom_images/yellow_img.png)](https://github.com/VivicatcHub)
+custom_images/yellow_img.png)](https://ko-fi.com/vivicaty)
 ```
 
 </td>
@@ -450,6 +475,8 @@ custom_images/yellow_img.png)](https://github.com/VivicatcHub)
 </table>
 </div>
 
+<sub>Banner: _Marin Kitagawa_ by [shirotxt](https://www.deviantart.com/shirotxt) on DeviantArt.</sub>
+
 Pro tip: If you make an image clickable, you’re basically saying, "Hey, this image is cool, but click it to discover something even cooler!" Just don’t Rickroll your audience… unless they deserve it. 😉
 
 ### Things to keep in Mind
@@ -464,7 +491,7 @@ What You Can Use:
 What You Can’t Use:
 
 - JavaScript: No `<script>` tags—GitHub keeps it safe and secure.
-- CSS Classes: Sorry, no `<div class="fancy">` here. Inline styles only.
+- CSS: Sorry, no `<div class="fancy">` and no inline `style="…"` either, GitHub strips them. Use attributes like `align`, `width` and `height` instead.
 - Interactive HTML: Stuff like `<input>` or `<button>` won’t work as expected.
 
 When in doubt, stick to Markdown for simplicity, but feel free to sprinkle in some HTML magic when Markdown falls short! 🪄
@@ -481,6 +508,9 @@ Here’s how it works:
 
 - Use the `?lines=` parameter to add sentences, separated by `;`.
 - Don’t forget to replace spaces with `%20` (Markdown loves encoding).
+
+> [!NOTE]
+> In the **Code** blocks below, long URLs are split over several lines so they fit on screen. When you copy them, put each URL back on a single line, without spaces, or the image won't load.
 
 <div align="center">
 <table border="1">
@@ -522,6 +552,8 @@ Here’s how it works:
 <p align="center">
 <a href="https://github.com/DenverCoder1/readme-typing-svg">
 <img src="https://readme-typing-svg.demolab.com/?lines=Typing%20colored%20text;Sty'%20hihi&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22"/>
+</a>
+</p>
 </td>
 </tr>
 </table>
@@ -589,6 +621,9 @@ This handy tool lets you display cool stats like:
 
 Here’s a quick example of how to use it:
 
+> [!NOTE]
+> In the **Code** blocks below, long URLs are split over several lines so they fit on screen. When you copy them, put each URL back on a single line, without spaces, or the image won't load.
+
 <div align="center">
 <table border="1">
 <tr>
@@ -611,7 +646,7 @@ Here’s a quick example of how to use it:
             &title_color=94e2d5
             &langs_count=8"
     alt="Most Used Languages"/>
-</br>
+<br>
 <img src="https://github-readme-stats.vercel.app/api
             ?username=VivicatcHub
             &show_icons=true
@@ -635,14 +670,14 @@ Here’s a quick example of how to use it:
 <td align="left">
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VivicatcHub&layout=compact&theme=transparent&text_color=cdd6f4&hide_border=true&icon_color=cba6f7&title_color=94e2d5&langs_count=8" alt="Most Used Languages"/>
-</br>
+<br>
 <img src="https://github-readme-stats.vercel.app/api?username=VivicatcHub&show_icons=true&theme=transparent&text_color=cdd6f4&icon_color=cba6f7&title_color=94e2d5&hide_border=true&rank_icon=percentile" alt="Stats"/>
 </td>
 </tr>
 </table>
 </div>
 
-Replace YourUsername with your GitHub handle, and boom, you’ve got a sleek, customizable stats card for your README. For more options and themes, check out [Anuraghazra’s repo](https://github.com/anuraghazra/github-readme-stats).
+Replace `VivicatcHub` with your GitHub handle, and boom, you’ve got a sleek, customizable stats card for your README. For more options and themes, check out [Anuraghazra’s repo](https://github.com/anuraghazra/github-readme-stats).
 
 Because who doesn’t love flexing those contribution graphs? 💪😏
 
@@ -650,7 +685,7 @@ Because who doesn’t love flexing those contribution graphs? 💪😏
 
 > Show Off Your Tech Stack Like a Pro
 
-Why just tell people what languages and tools you use when you can show them? Thanks to [Skillicons](https://github.com/edmartelo/skillicons) by [Edmartelo](https://github.com/edmartelo), you can add slick, minimalist icons for programming languages, tools, and even social media!
+Why just tell people what languages and tools you use when you can show them? Thanks to [Skill Icons](https://github.com/tandpfun/skill-icons) by [tandpfun](https://github.com/tandpfun), you can add slick, minimalist icons for programming languages, tools, and even social media!
 
 <div align="center">
 <table border="1">
@@ -720,4 +755,11 @@ Let people stalk... uh... follow—you on different platforms:
 
 Just tweak the `i=` parameter with the icons you need and voilà, your README just got a whole lot fancier! 🚀
 
-Btw, the entire list is [here](https://github.com/edmartelo/skillicons)
+Btw, the entire list is [here](https://github.com/tandpfun/skill-icons#icons-list)
+
+## Contributors
+
+|                                                                                       | Member   | GitHub                                           |
+| :-----------------------------------------------------------------------------------: | -------- | ------------------------------------------------ |
+|  <img src="https://github.com/VivicatcHub.png?size=96" width="48" alt="VivicatcHub">  | Valentin | [@VivicatcHub](https://github.com/VivicatcHub)   |
+| <img src="https://github.com/LeonardLeroy.png?size=96" width="48" alt="LeonardLeroy"> | Leonard  | [@LeonardLeroy](https://github.com/LeonardLeroy) |
